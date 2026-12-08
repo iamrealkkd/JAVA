@@ -46,6 +46,7 @@ class Compute extends Library {
     }
 
     void show() {
+        fine();
         super.show();
 
         System.out.println("Days: " + d);
@@ -61,8 +62,6 @@ public class _01_0_inheritance_using_super {
     public static void main(String[] args) {
 
         Compute ob = new Compute("Java", "Junaid Sir", 500, 15);
-
-        ob.fine();
         ob.show();
     }
 }
